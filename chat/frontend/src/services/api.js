@@ -1,5 +1,4 @@
-const API_URL = "http://localhost:5000";
-
+const API_URL = "https://real-chat-production-c1bd.up.railway.app";
 // Login
 export async function login(data) {
   const response = await fetch(`${API_URL}/login`, {
