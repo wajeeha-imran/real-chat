@@ -26,8 +26,8 @@ AppDataSource.initialize()
   .then(() => {
     console.log("DB connected");
 
-    server.listen(5000, () => {
-      console.log("Server running on http://localhost:5000");
+    server.listen(PORT, () => {
+      console.log(`Server running on port ${PORT}`);
     });
   })
   .catch((err) => {
